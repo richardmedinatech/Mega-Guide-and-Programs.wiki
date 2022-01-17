@@ -1,0 +1,94 @@
+**List of programs for IT work-*
+
+I will update this wiki weekly-
+Most of these are opensource and have paid options as well.
+I am also not affiliated in anyway with this list of Software,
+that being said please support these creators for the time and hard work.
+
+--------------------------------------------------------------------------------
+**Port Scanning and enumeration**
+
+**Zenmap-Port scanning tool-**
+Zenmap is the windows GUI for nmap- 
+This program scans ports on windows and makes it much easier to do a port scan.
+Below is the link to download the software-
+"https://nmap.org/zenmap/":https://nmap.org/zenmap/
+
+**Angry Ip-Port scanning tool**
+Angry IP Scanner (or simply ipscan) is an open-source and cross-platform network scanner 
+designed to be fast and simple to use. It scans IP addresses and ports.
+Below is the link to download the software-
+"https://angryip.org/":https://angryip.org/
+
+**Whatismyip.com-Web based IP port scanning-**
+What is my IP allows you to scan your open ports thru the web as well as shows 
+what your current public IP address is.
+Below is the link-
+"https://www.whatismyip.com/port-scanner/":https://www.whatismyip.com/port-scanner/
+
+---------------------------------------------------------------------------------
+**Ventoy-Iso bootable tool-**
+Ventoy is an amazing opensource iso installer. 
+You can add multiple ISO files on one flash drive that 
+Ventoy will in turn make it bootable.
+Below is the link to download the software-
+"https://www.ventoy.net/en/index.html":https://www.ventoy.net/en/index.html
+
+----------------------------------------------------------------------------------
+Password Managers-
+
+**BitWarden-Opensource password manager-**
+Securely store passwords and sync passwords to different devices.
+Below is the link to download the software-
+"https://bitwarden.com/":https://bitwarden.com/
+
+**Keypass-Opensource password manager-**
+KeePass is a GPLv2-licensed password manager, primarily designed for Windows but 
+also running elsewhere. KeePass offers multiple strong encryption options, easy exports, 
+multiple user keys, advanced searching features, and more. Designed for desktop use, 
+there are plugins that allow direct use from your web browser, and it can run from a 
+USB stick if you'd prefer to physically carry your passwords from machine to machine.
+Below is the link to download the software-
+"https://keepass.info/":https://keepass.info/
+
+**Keypassx- Open source password manager based of keypass-**
+KeePassX is an application for people with extremly high demands on secure personal data management. It has a light interface, is cross platform and published under the terms of the GNU General Public License.
+Below is the link to download the software-
+[https://www.keepassx.org/](https://www.keepassx.org/)
+
+----------------------------------------------------------------------------------
+**Brave-More secure web browser than chrome-**
+Brave is a fast, feature-rich and secure browser for personal and professional use. 
+It's good for internet users who want a more private browser than Brave's big-name 
+competitors, but it's also good for those who need a cryptocurrency wallet built 
+directly into the browser.
+Below is the link to download the software-
+"https://brave.com/":https://brave.com/
+
+----------------------------------------------------------------------------------
+**Hypervisors-** 
+
+**Virtualbox- Open sourced type 2 hypervisor**
+VirtualBox is a general-purpose virtualization tool for x86 and x86-64 hardware, 
+targeted at server, desktop, and embedded use, that allows users and administrators 
+to easily run multiple guest operating systems on a single host.
+Below is the link to download the software-
+"https://www.virtualbox.org/wiki/VirtualBox":https://www.virtualbox.org/wiki/VirtualBox
+
+**Qemu- Open sourced type 2 hypervisor**
+Full-system emulation. Run operating systems for any machine, on any supported 
+architecture.
+Below is the link to download the software-
+"https://www.qemu.org/":https://www.qemu.org/
+
+**Citrix Hypervisor- Open sourced type 1 hypervisor**
+Citrix Hypervisor provides a highly reliable and secure open source virtualization 
+platform for cloud, server and desktop virtualization infrastructures.
+Based on the xen project hypervisor.
+Below is the link to download the software-
+"https://www.citrix.com/products/citrix-hypervisor/":https://www.citrix.com/products/citrix-hypervisor/
+
+----------------------------------------------------------------------------------
+
+
+
